@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-25T05:31:29.285Z",
+  "updatedAt": "2026-11-30T04:21:03.925Z",
   "source": "youtube-rss",
   "channels": [
     {
@@ -40,6 +40,40 @@
     }
   ],
   "items": [
+    {
+      "id": "youtube-6B63DEkUg5Q",
+      "videoId": "6B63DEkUg5Q",
+      "type": "music",
+      "source": "Gen Rosso",
+      "author": "Gen Rosso",
+      "title": "Gen Rosso - Per me (Live in Vigevano)",
+      "description": "Pieza musical obtenida del canal oficial.",
+      "url": "https://www.youtube.com/watch?v=6B63DEkUg5Q",
+      "image": "https://i.ytimg.com/vi/6B63DEkUg5Q/hqdefault.jpg",
+      "libraryId": "liturgy",
+      "external": true,
+      "verified": true,
+      "dynamic": true,
+      "tier": "main",
+      "publishedAt": "2026-11-29T20:00:08+00:00"
+    },
+    {
+      "id": "youtube-o4hXXhv8MJE",
+      "videoId": "o4hXXhv8MJE",
+      "type": "music",
+      "source": "Gen Rosso",
+      "author": "Gen Rosso",
+      "title": "Per me (Live in Vigevano)",
+      "description": "Pieza musical obtenida del canal oficial.",
+      "url": "https://www.youtube.com/watch?v=o4hXXhv8MJE",
+      "image": "https://i.ytimg.com/vi/o4hXXhv8MJE/hqdefault.jpg",
+      "libraryId": "liturgy",
+      "external": true,
+      "verified": true,
+      "dynamic": true,
+      "tier": "main",
+      "publishedAt": "2026-11-29T16:37:57+00:00"
+    },
     {
       "id": "youtube-2fisdjTfKDE",
       "videoId": "2fisdjTfKDE",
