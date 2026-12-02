@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-01T11:57:50.144Z",
-  "source": "youtube-rss",
+  "updatedAt": "2026-12-02T18:20:10.439Z",
+  "source": "previous-snapshot",
   "channels": [
     {
       "name": "Hakuna Group Music",
@@ -2986,11 +2986,23 @@
       "error": "fetch failed"
     },
     {
+      "source": "Inazio",
+      "error": "fetch failed"
+    },
+    {
       "source": "Nico Montero",
       "error": "fetch failed"
     },
     {
       "source": "Kairoi",
+      "error": "fetch failed"
+    },
+    {
+      "source": "Gen Rosso",
+      "error": "fetch failed"
+    },
+    {
+      "source": "tuyo",
       "error": "fetch failed"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T11:57:49.403Z",
+  "updatedAt": "2026-12-02T18:20:10.095Z",
   "source": "youtube-rss",
   "channels": [
     {
@@ -42837,7 +42837,15 @@
   ],
   "failures": [
     {
+      "source": "Opus Dei",
+      "error": "fetch failed"
+    },
+    {
       "source": "Ecclesia COPE",
+      "error": "fetch failed"
+    },
+    {
+      "source": "Se Buscan Rebeldes",
       "error": "fetch failed"
     },
     {
@@ -42849,11 +42857,23 @@
       "error": "fetch failed"
     },
     {
+      "source": "Hallow: Prayer & Meditation",
+      "error": "fetch failed"
+    },
+    {
       "source": "Catholic Stuff",
       "error": "fetch failed"
     },
     {
+      "source": "Fundación CARF",
+      "error": "fetch failed"
+    },
+    {
       "source": "Bosco Films",
+      "error": "fetch failed"
+    },
+    {
+      "source": "QNTLC",
       "error": "fetch failed"
     },
     {
@@ -42862,6 +42882,10 @@
     },
     {
       "source": "Jordan B. Peterson",
+      "error": "fetch failed"
+    },
+    {
+      "source": "Luis Gutiérrez Rojas",
       "error": "fetch failed"
     },
     {
@@ -42882,7 +42906,7 @@
     },
     {
       "source": "María Calvo",
-      "error": "No se encontró el identificador del canal"
+      "error": "fetch failed"
     },
     {
       "source": "Rafa Lafuente",
@@ -42893,12 +42917,16 @@
       "error": "fetch failed"
     },
     {
+      "source": "Ricardo Piñero",
+      "error": "fetch failed"
+    },
+    {
       "source": "Ricardo Calleja",
       "error": "fetch failed"
     },
     {
       "source": "Ana Iris Simón",
-      "error": "No se encontró el identificador del canal"
+      "error": "fetch failed"
     },
     {
       "source": "Leopoldo Abadía",
@@ -42917,15 +42945,35 @@
       "error": "fetch failed"
     },
     {
+      "source": "Mario Alonso Puig",
+      "error": "fetch failed"
+    },
+    {
       "source": "AUTE",
       "error": "fetch failed"
     },
     {
+      "source": "EWTN España",
+      "error": "fetch failed"
+    },
+    {
+      "source": "Álex Rovira",
+      "error": "fetch failed"
+    },
+    {
       "source": "Nuccio Ordine",
-      "error": "No se encontró el identificador del canal"
+      "error": "fetch failed"
+    },
+    {
+      "source": "Álvaro Bilbao",
+      "error": "fetch failed"
     },
     {
       "source": "María Álvarez de las Asturias",
+      "error": "fetch failed"
+    },
+    {
+      "source": "Pablo Blanco Sarto",
       "error": "fetch failed"
     },
     {
@@ -42953,7 +43001,15 @@
       "error": "fetch failed"
     },
     {
+      "source": "Stephen Covey Principles HQ",
+      "error": "fetch failed"
+    },
+    {
       "source": "Simon Sinek",
+      "error": "fetch failed"
+    },
+    {
+      "source": "Juan Arana",
       "error": "fetch failed"
     },
     {
@@ -42961,8 +43017,12 @@
       "error": "fetch failed"
     },
     {
+      "source": "Catherine L'Ecuyer",
+      "error": "fetch failed"
+    },
+    {
       "source": "José Ramón Ayllón",
-      "error": "No se encontró el identificador del canal"
+      "error": "fetch failed"
     },
     {
       "source": "EWTN Español",
@@ -42974,6 +43034,10 @@
     },
     {
       "source": "Hakuna Group Music",
+      "error": "fetch failed"
+    },
+    {
+      "source": "10 minutos con Jesús",
       "error": "fetch failed"
     },
     {
@@ -42990,6 +43054,10 @@
     },
     {
       "source": "The Catholic Talk Show",
+      "error": "fetch failed"
+    },
+    {
+      "source": "Facultad de Teología UNAV",
       "error": "fetch failed"
     },
     {
@@ -43010,6 +43078,14 @@
     },
     {
       "source": "Fernando García de Cortázar",
+      "error": "fetch failed"
+    },
+    {
+      "source": "Rafa Guerrero",
+      "error": "fetch failed"
+    },
+    {
+      "source": "Rafael Santandreu",
       "error": "fetch failed"
     },
     {

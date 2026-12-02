@@ -296,7 +296,7 @@
       "hoursComplete": true,
       "complete": true,
       "sections": 10,
-      "updatedAt": "2026-12-01T11:57:58.074Z"
+      "updatedAt": "2026-12-02T18:20:11.942Z"
     },
     {
       "date": "2026-12-03",
@@ -307,7 +307,7 @@
       "hoursComplete": true,
       "complete": false,
       "sections": 9,
-      "updatedAt": "2026-12-01T11:58:03.741Z"
+      "updatedAt": "2026-12-02T18:20:19.004Z"
     },
     {
       "date": "2026-12-04",
@@ -318,7 +318,18 @@
       "hoursComplete": true,
       "complete": false,
       "sections": 9,
-      "updatedAt": "2026-12-01T11:58:09.587Z"
+      "updatedAt": "2026-12-02T18:20:24.333Z"
+    },
+    {
+      "date": "2026-12-05",
+      "file": "data/liturgy/days/2026-12-05.json",
+      "sourceCelebration": "Sábado, I semana de Adviento 1ª semana",
+      "calendarStatus": "unverified",
+      "calendarReason": "Fecha comprobada en iBreviary. El proveedor no identifica la edición ni permite seleccionar el calendario propio de España. Puede omitir celebraciones españolas o diocesanas. No se han calculado rangos ni primeras vísperas.",
+      "hoursComplete": true,
+      "complete": true,
+      "sections": 10,
+      "updatedAt": "2026-12-02T18:20:29.662Z"
     }
   ],
   "common": [
@@ -1173,8 +1184,8 @@
       "2026-11-08": "Domingo XXXII del tiempo ordinario en el calendario CEE. Las variantes locales deben comprobarse."
     }
   },
-  "updatedAt": "2026-12-01T11:58:44.648Z",
+  "updatedAt": "2026-12-02T18:20:58.854Z",
   "availableFrom": "2026-11-05",
-  "availableTo": "2026-12-04",
-  "commonUpdatedAt": "2026-12-01T11:58:44.648Z"
+  "availableTo": "2026-12-05",
+  "commonUpdatedAt": "2026-12-02T18:20:58.853Z"
 }
