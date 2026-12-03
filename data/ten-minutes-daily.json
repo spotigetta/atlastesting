@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-02T18:20:08.634Z",
+  "updatedAt": "2026-12-03T22:10:40.566Z",
   "source": "https://www.spreaker.com/show/3226894/episodes/feed",
   "episodes": [
+    {
+      "title": "03-12-2026 Ha mirado la humildad de su esclava - 10 Minutos con Jesús",
+      "publishedAt": "2026-12-02T22:09:26.000Z",
+      "description": "Ponte en presencia de Dios. Trata de hablar con Él. 10 minutos son 10 minutos aunque te puedas distraer. Llega hasta el final. Sé constante. El Espíritu Santo actúa “a fuego lento” y requiere constancia. Audios de 10 minutos que te ayudan a rezar. Un pasaje del Evangelio, una idea, una anécdota y un sacerdote que te habla y habla al Señor invitándote a compa",
+      "pageUrl": "https://www.spreaker.com/episode/03-12-2026-ha-mirado-la-humildad-de-su-esclava-10-minutos-con-jesus--76789306",
+      "audioUrl": "https://api.spreaker.com/download/episode/76789306/03_12_2026_ha_mirado_humildad_su_esclava_mf_184756049_feed_1.mp3",
+      "duration": "643",
+      "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
+    },
     {
       "title": "02-12-2026 Se alegra mi espíritu. - 10 Minutos con Jesús",
       "publishedAt": "2026-12-01T21:27:40.000Z",
@@ -171,15 +180,6 @@
       "pageUrl": "https://www.spreaker.com/episode/14-11-2026-las-puertas-de-la-felicidad-iii-los-mansos-10-minutos-con-jesus--76351793",
       "audioUrl": "https://api.spreaker.com/download/episode/76351793/14_11_2026_las_puertas_felicidad_iii_los_mf_183797845_feed_1.mp3",
       "duration": "788",
-      "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
-    },
-    {
-      "title": "13-11-2026 El Dios que alegra mi juventud (II) - 10 Minutos con Jesús",
-      "publishedAt": "2026-11-12T22:25:47.000Z",
-      "description": "Ponte en presencia de Dios. Trata de hablar con Él. 10 minutos son 10 minutos aunque te puedas distraer. Llega hasta el final. Sé constante. El Espíritu Santo actúa “a fuego lento” y requiere constancia. Audios de 10 minutos que te ayudan a rezar. Un pasaje del Evangelio, una idea, una anécdota y un sacerdote que te habla y habla al Señor invitándote a compa",
-      "pageUrl": "https://www.spreaker.com/episode/13-11-2026-el-dios-que-alegra-mi-juventud-ii-10-minutos-con-jesus--76326230",
-      "audioUrl": "https://api.spreaker.com/download/episode/76326230/13_11_2026_el_dios_alegra_mi_juventud_ii_mf_183749671_feed_1.mp3",
-      "duration": "685",
       "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
     }
   ]

@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T18:20:10.439Z",
-  "source": "previous-snapshot",
+  "updatedAt": "2026-12-03T22:10:49.469Z",
+  "source": "youtube-rss",
   "channels": [
     {
       "name": "Hakuna Group Music",
@@ -40,6 +40,23 @@
     }
   ],
   "items": [
+    {
+      "id": "youtube-jIVNwRYLgsA",
+      "videoId": "jIVNwRYLgsA",
+      "type": "music",
+      "source": "Hakuna Group Music",
+      "author": "Hakuna Group Music",
+      "title": "La Doble Gira",
+      "description": "Pieza musical obtenida del canal oficial.",
+      "url": "https://www.youtube.com/watch?v=jIVNwRYLgsA",
+      "image": "https://i.ytimg.com/vi/jIVNwRYLgsA/hqdefault.jpg",
+      "libraryId": "liturgy",
+      "external": true,
+      "verified": true,
+      "dynamic": true,
+      "tier": "main",
+      "publishedAt": "2026-11-30T09:57:49+00:00"
+    },
     {
       "id": "youtube-6B63DEkUg5Q",
       "videoId": "6B63DEkUg5Q",
@@ -2980,34 +2997,5 @@
       "publishedAt": ""
     }
   ],
-  "failures": [
-    {
-      "source": "Hakuna Group Music",
-      "error": "fetch failed"
-    },
-    {
-      "source": "Inazio",
-      "error": "fetch failed"
-    },
-    {
-      "source": "Nico Montero",
-      "error": "fetch failed"
-    },
-    {
-      "source": "Kairoi",
-      "error": "fetch failed"
-    },
-    {
-      "source": "Gen Rosso",
-      "error": "fetch failed"
-    },
-    {
-      "source": "tuyo",
-      "error": "fetch failed"
-    },
-    {
-      "source": "Gen Verde",
-      "error": "fetch failed"
-    }
-  ]
+  "failures": []
 }
