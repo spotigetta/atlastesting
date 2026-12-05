@@ -329,7 +329,7 @@
       "hoursComplete": true,
       "complete": true,
       "sections": 10,
-      "updatedAt": "2026-12-04T11:35:26.879Z"
+      "updatedAt": "2026-12-05T04:32:02.479Z"
     },
     {
       "date": "2026-12-06",
@@ -340,7 +340,7 @@
       "hoursComplete": true,
       "complete": true,
       "sections": 10,
-      "updatedAt": "2026-12-04T11:35:32.715Z"
+      "updatedAt": "2026-12-05T04:32:08.525Z"
     },
     {
       "date": "2026-12-07",
@@ -351,7 +351,18 @@
       "hoursComplete": true,
       "complete": false,
       "sections": 9,
-      "updatedAt": "2026-12-04T11:35:36.105Z"
+      "updatedAt": "2026-12-05T04:32:11.499Z"
+    },
+    {
+      "date": "2026-12-08",
+      "file": "data/liturgy/days/2026-12-08.json",
+      "sourceCelebration": "Martes, II semana de Adviento 2ª semana",
+      "calendarStatus": "unverified",
+      "calendarReason": "Fecha comprobada en iBreviary. El proveedor no identifica la edición ni permite seleccionar el calendario propio de España. Puede omitir celebraciones españolas o diocesanas. No se han calculado rangos ni primeras vísperas.",
+      "hoursComplete": true,
+      "complete": true,
+      "sections": 10,
+      "updatedAt": "2026-12-05T04:32:17.000Z"
     }
   ],
   "common": [
@@ -1206,8 +1217,8 @@
       "2026-11-08": "Domingo XXXII del tiempo ordinario en el calendario CEE. Las variantes locales deben comprobarse."
     }
   },
-  "updatedAt": "2026-12-04T11:36:05.434Z",
+  "updatedAt": "2026-12-05T04:32:46.560Z",
   "availableFrom": "2026-11-05",
-  "availableTo": "2026-12-07",
-  "commonUpdatedAt": "2026-12-04T11:36:05.433Z"
+  "availableTo": "2026-12-08",
+  "commonUpdatedAt": "2026-12-05T04:32:46.559Z"
 }

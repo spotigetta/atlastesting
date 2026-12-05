@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T22:10:49.469Z",
+  "updatedAt": "2026-12-05T04:32:01.287Z",
   "source": "youtube-rss",
   "channels": [
     {
@@ -40,6 +40,40 @@
     }
   ],
   "items": [
+    {
+      "id": "youtube-Lb_1HnwWLJY",
+      "videoId": "Lb_1HnwWLJY",
+      "type": "music",
+      "source": "Gen Rosso",
+      "author": "Gen Rosso",
+      "title": "Gen Rosso - The Reason (Live Streaming \"The Reason We Care\")",
+      "description": "Pieza musical obtenida del canal oficial.",
+      "url": "https://www.youtube.com/watch?v=Lb_1HnwWLJY",
+      "image": "https://i.ytimg.com/vi/Lb_1HnwWLJY/hqdefault.jpg",
+      "libraryId": "liturgy",
+      "external": true,
+      "verified": true,
+      "dynamic": true,
+      "tier": "main",
+      "publishedAt": "2026-12-04T20:00:11+00:00"
+    },
+    {
+      "id": "youtube-Qrq9FQNb6Y0",
+      "videoId": "Qrq9FQNb6Y0",
+      "type": "music",
+      "source": "Gen Rosso",
+      "author": "Gen Rosso",
+      "title": "Gen Rosso - \"The Reason\" New Live Version",
+      "description": "Pieza musical obtenida del canal oficial.",
+      "url": "https://www.youtube.com/watch?v=Qrq9FQNb6Y0",
+      "image": "https://i.ytimg.com/vi/Qrq9FQNb6Y0/hqdefault.jpg",
+      "libraryId": "liturgy",
+      "external": true,
+      "verified": true,
+      "dynamic": true,
+      "tier": "main",
+      "publishedAt": "2026-12-04T16:43:24+00:00"
+    },
     {
       "id": "youtube-jIVNwRYLgsA",
       "videoId": "jIVNwRYLgsA",
