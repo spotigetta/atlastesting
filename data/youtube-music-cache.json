@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T04:32:01.287Z",
-  "source": "youtube-rss",
+  "updatedAt": "2026-12-09T07:45:49.182Z",
+  "source": "previous-snapshot",
   "channels": [
     {
       "name": "Hakuna Group Music",
@@ -3031,5 +3031,42 @@
       "publishedAt": ""
     }
   ],
-  "failures": []
+  "failures": [
+    {
+      "source": "Hakuna Group Music",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Inazio",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Nico Montero",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Kairoi",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Gen Rosso",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Ain Karem",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "tuyo",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Coro de Monjes de Solesmes",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Gen Verde",
+      "error": "503 www.youtube.com"
+    }
+  ]
 }

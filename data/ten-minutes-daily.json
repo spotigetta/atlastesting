@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-07T04:22:27.254Z",
+  "updatedAt": "2026-12-09T07:45:42.495Z",
   "source": "https://www.spreaker.com/show/3226894/episodes/feed",
   "episodes": [
+    {
+      "title": "09-12-2026 Descanso en Ti - 10 Minutos con Jesús",
+      "publishedAt": "2026-12-08T23:28:38.000Z",
+      "description": "Ponte en presencia de Dios. Trata de hablar con Él. 10 minutos son 10 minutos aunque te puedas distraer. Llega hasta el final. Sé constante. El Espíritu Santo actúa “a fuego lento” y requiere constancia. Audios de 10 minutos que te ayudan a rezar. Un pasaje del Evangelio, una idea, una anécdota y un sacerdote que te habla y habla al Señor invitándote a compa",
+      "pageUrl": "https://www.spreaker.com/episode/09-12-2026-descanso-en-ti-10-minutos-con-jesus--76936757",
+      "audioUrl": "https://api.spreaker.com/download/episode/76936757/09_12_2026_descanso_ti_10_minutos_con_mf_185057710_feed_1.mp3",
+      "duration": "650",
+      "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
+    },
+    {
+      "title": "08-12-2026 IX Santidad en expansión - 10 Minutos con Jesús",
+      "publishedAt": "2026-12-08T23:25:33.000Z",
+      "description": "Ponte en presencia de Dios. Trata de hablar con Él. 10 minutos son 10 minutos aunque te puedas distraer. Llega hasta el final. Sé constante. El Espíritu Santo actúa “a fuego lento” y requiere constancia. Audios de 10 minutos que te ayudan a rezar. Un pasaje del Evangelio, una idea, una anécdota y un sacerdote que te habla y habla al Señor invitándote a compa",
+      "pageUrl": "https://www.spreaker.com/episode/08-12-2026-ix-santidad-en-expansion-10-minutos-con-jesus--76936758",
+      "audioUrl": "https://api.spreaker.com/download/episode/76936758/08_12_2026_ix_santidad_expansion_10_minutos_mf_185057708_feed_1.mp3",
+      "duration": "584",
+      "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
+    },
     {
       "title": "07-12-2026 VIII No tienen vino - 10 Minutos con Jesús",
       "publishedAt": "2026-12-06T20:38:00.000Z",
@@ -162,24 +180,6 @@
       "pageUrl": "https://www.spreaker.com/episode/20-11-2026-nos-otros-10-minutos-con-jesus--76473088",
       "audioUrl": "https://api.spreaker.com/download/episode/76473088/20_11_2026_nos_otros_10_minutos_jesus_mf_184103564_feed_1.mp3",
       "duration": "585",
-      "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
-    },
-    {
-      "title": "19-11-2026 Lágrimas que purifican - 10 Minutos con Jesús",
-      "publishedAt": "2026-11-18T23:05:48.000Z",
-      "description": "Ponte en presencia de Dios. Trata de hablar con Él. 10 minutos son 10 minutos aunque te puedas distraer. Llega hasta el final. Sé constante. El Espíritu Santo actúa “a fuego lento” y requiere constancia. Audios de 10 minutos que te ayudan a rezar. Un pasaje del Evangelio, una idea, una anécdota y un sacerdote que te habla y habla al Señor invitándote a compa",
-      "pageUrl": "https://www.spreaker.com/episode/19-11-2026-lagrimas-que-purifican-10-minutos-con-jesus--76457027",
-      "audioUrl": "https://api.spreaker.com/download/episode/76457027/19_11_2026_lagrimas_purifican_10_minutos_con_mf_184052754_feed_1.mp3",
-      "duration": "668",
-      "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
-    },
-    {
-      "title": "18-11-2026 ¡Hazte cura! - 10 Minutos con Jesús",
-      "publishedAt": "2026-11-17T22:06:26.000Z",
-      "description": "Ponte en presencia de Dios. Trata de hablar con Él. 10 minutos son 10 minutos aunque te puedas distraer. Llega hasta el final. Sé constante. El Espíritu Santo actúa “a fuego lento” y requiere constancia. Audios de 10 minutos que te ayudan a rezar. Un pasaje del Evangelio, una idea, una anécdota y un sacerdote que te habla y habla al Señor invitándote a compa",
-      "pageUrl": "https://www.spreaker.com/episode/18-11-2026-hazte-cura-10-minutos-con-jesus--76429055",
-      "audioUrl": "https://api.spreaker.com/download/episode/76429055/18_11_2026_hazte_cura_10_minutos_jesus_mf_183984784_feed_1.mp3",
-      "duration": "601",
       "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
     }
   ]

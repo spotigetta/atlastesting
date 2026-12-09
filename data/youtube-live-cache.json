@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:21:01.895Z",
+  "updatedAt": "2026-12-09T07:45:48.440Z",
   "source": "youtube-rss",
   "channels": [
     {
@@ -334,6 +334,40 @@
     }
   ],
   "items": [
+    {
+      "id": "youtube-jhnTaSdl5os",
+      "videoId": "jhnTaSdl5os",
+      "type": "video",
+      "source": "Simon Sinek",
+      "author": "Simon Sinek",
+      "title": "Being Direct Is Not the Same As Being Rude",
+      "description": "Vídeo reciente del canal configurado en Atlas.",
+      "url": "https://www.youtube.com/watch?v=jhnTaSdl5os",
+      "image": "https://i.ytimg.com/vi/jhnTaSdl5os/hqdefault.jpg",
+      "libraryId": "doctrine",
+      "external": true,
+      "verified": true,
+      "dynamic": true,
+      "tier": "main",
+      "publishedAt": "2026-12-08T18:04:04+00:00"
+    },
+    {
+      "id": "youtube-bFIR7s_TNzI",
+      "videoId": "bFIR7s_TNzI",
+      "type": "video",
+      "source": "Simon Sinek",
+      "author": "Simon Sinek",
+      "title": "What Crisis Response Teaches Us About Leading People | Former 911 Dispatcher Chela Cottrell",
+      "description": "Vídeo reciente del canal configurado en Atlas.",
+      "url": "https://www.youtube.com/watch?v=bFIR7s_TNzI",
+      "image": "https://i.ytimg.com/vi/bFIR7s_TNzI/hqdefault.jpg",
+      "libraryId": "doctrine",
+      "external": true,
+      "verified": true,
+      "dynamic": true,
+      "tier": "main",
+      "publishedAt": "2026-12-08T15:00:37+00:00"
+    },
     {
       "id": "youtube-nCrQ1tsqZlo",
       "videoId": "nCrQ1tsqZlo",
@@ -42799,70 +42833,104 @@
       "dynamic": true,
       "tier": "main",
       "publishedAt": "2026-09-21T16:00:15+00:00"
-    },
-    {
-      "id": "youtube-yURK4e5ltsw",
-      "videoId": "yURK4e5ltsw",
-      "type": "video",
-      "source": "María Calvo",
-      "author": "María Calvo",
-      "title": "🚨 EN VIVO NOTICIAS: IRÁN ADVIERTE A TRUMP CON ATAQUE TOTAL! UCRANIA RUSIA PUTIN EEUU YEMEN",
-      "description": "Vídeo reciente del canal configurado en Atlas.",
-      "url": "https://www.youtube.com/watch?v=yURK4e5ltsw",
-      "image": "https://i.ytimg.com/vi/yURK4e5ltsw/hqdefault.jpg",
-      "libraryId": "doctrine",
-      "external": true,
-      "verified": true,
-      "dynamic": true,
-      "tier": "main",
-      "publishedAt": "2026-09-21T14:25:20+00:00"
-    },
-    {
-      "id": "youtube-9Yaog_uQqsQ",
-      "videoId": "9Yaog_uQqsQ",
-      "type": "video",
-      "source": "The Rest Is History",
-      "author": "The Rest Is History",
-      "title": "\"Tom, I know you're passionate about cows, aren't you?\"",
-      "description": "Vídeo reciente del canal configurado en Atlas.",
-      "url": "https://www.youtube.com/watch?v=9Yaog_uQqsQ",
-      "image": "https://i.ytimg.com/vi/9Yaog_uQqsQ/hqdefault.jpg",
-      "libraryId": "doctrine",
-      "external": true,
-      "verified": true,
-      "dynamic": true,
-      "tier": "main",
-      "publishedAt": "2026-09-21T14:19:51+00:00"
     }
   ],
   "failures": [
     {
+      "source": "Opus Dei",
+      "error": "503 www.youtube.com"
+    },
+    {
       "source": "Ecclesia COPE",
       "error": "404 www.youtube.com"
+    },
+    {
+      "source": "Se Buscan Rebeldes",
+      "error": "503 www.youtube.com"
     },
     {
       "source": "ROME REPORTS en Español",
       "error": "fetch failed"
     },
     {
+      "source": "Bishop Robert Barron",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Hallow: Prayer & Meditation",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Catholic Stuff",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Fundación CARF",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Bosco Films",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "QNTLC",
+      "error": "503 www.youtube.com"
+    },
+    {
       "source": "ACI Prensa",
       "error": "404 www.youtube.com"
+    },
+    {
+      "source": "Jordan B. Peterson",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Luis Gutiérrez Rojas",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Marian Rojas-Estapé",
+      "error": "503 www.youtube.com"
     },
     {
       "source": "Víctor Küppers",
       "error": "No se encontró el identificador del canal"
     },
     {
+      "source": "It's Time To Think",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Dr. Arthur Brooks",
+      "error": "503 www.youtube.com"
+    },
+    {
       "source": "María Calvo",
       "error": "No se encontró el identificador del canal"
     },
     {
+      "source": "Rafa Lafuente",
+      "error": "503 www.youtube.com"
+    },
+    {
       "source": "Pep Borrell",
-      "error": "No se encontró el identificador del canal"
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Ricardo Piñero",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Ricardo Calleja",
+      "error": "503 www.youtube.com"
     },
     {
       "source": "Ana Iris Simón",
       "error": "No se encontró el identificador del canal"
+    },
+    {
+      "source": "Leopoldo Abadía",
+      "error": "503 www.youtube.com"
     },
     {
       "source": "Gregorio Luri",
@@ -42873,8 +42941,48 @@
       "error": "No se encontró el identificador del canal"
     },
     {
+      "source": "Álvaro González-Alorda",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Mario Alonso Puig",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "AUTE",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Sin Medias Tintas",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "EWTN España",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Álex Rovira",
+      "error": "503 www.youtube.com"
+    },
+    {
       "source": "Nuccio Ordine",
       "error": "No se encontró el identificador del canal"
+    },
+    {
+      "source": "Álvaro Bilbao",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "María Álvarez de las Asturias",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Pablo Blanco Sarto",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Scott Hahn",
+      "error": "503 www.youtube.com"
     },
     {
       "source": "Peter Kreeft",
@@ -42885,24 +42993,108 @@
       "error": "No se encontró el identificador del canal"
     },
     {
+      "source": "Marcelo Gullo Omodeo",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Jesús Silva Castignani",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Cura de Toledo",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Stephen Covey Principles HQ",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Juan Arana",
+      "error": "503 www.youtube.com"
+    },
+    {
       "source": "Aquilino Polaino",
       "error": "No se encontró el identificador del canal"
+    },
+    {
+      "source": "Catherine L'Ecuyer",
+      "error": "503 www.youtube.com"
     },
     {
       "source": "José Ramón Ayllón",
       "error": "No se encontró el identificador del canal"
     },
     {
+      "source": "EWTN Español",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Vatican News Español",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Hakuna Group Music",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "10 minutos con Jesús",
+      "error": "503 www.youtube.com"
+    },
+    {
       "source": "Meditaciones en español",
       "error": "No se encontró el identificador del canal"
+    },
+    {
+      "source": "The Rest Is History",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "ISCR Universidad de Navarra",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "The Catholic Talk Show",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Facultad de Teología UNAV",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Francisco Ugarte",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Francisco Insa",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Alfonso Aguiló",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Emilio Duró",
+      "error": "503 www.youtube.com"
     },
     {
       "source": "Fernando García de Cortázar",
       "error": "No se encontró el identificador del canal"
     },
     {
+      "source": "Rafa Guerrero",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Rafael Santandreu",
+      "error": "503 www.youtube.com"
+    },
+    {
       "source": "Higinio Marín",
       "error": "No se encontró el identificador del canal"
+    },
+    {
+      "source": "Andrew Huberman",
+      "error": "503 www.youtube.com"
     }
   ]
 }
