@@ -395,7 +395,7 @@
       "hoursComplete": true,
       "complete": true,
       "sections": 10,
-      "updatedAt": "2026-12-10T11:22:35.328Z"
+      "updatedAt": "2026-12-11T12:09:09.884Z"
     },
     {
       "date": "2026-12-12",
@@ -406,7 +406,7 @@
       "hoursComplete": true,
       "complete": true,
       "sections": 10,
-      "updatedAt": "2026-12-10T11:22:40.876Z"
+      "updatedAt": "2026-12-11T12:09:17.689Z"
     },
     {
       "date": "2026-12-13",
@@ -417,7 +417,18 @@
       "hoursComplete": true,
       "complete": true,
       "sections": 10,
-      "updatedAt": "2026-12-10T11:22:46.563Z"
+      "updatedAt": "2026-12-11T12:09:23.605Z"
+    },
+    {
+      "date": "2026-12-14",
+      "file": "data/liturgy/days/2026-12-14.json",
+      "sourceCelebration": "Lunes, III semana de Adviento, 3ª semana",
+      "calendarStatus": "unverified",
+      "calendarReason": "Fecha comprobada en iBreviary. El proveedor no identifica la edición ni permite seleccionar el calendario propio de España. Puede omitir celebraciones españolas o diocesanas. No se han calculado rangos ni primeras vísperas.",
+      "hoursComplete": true,
+      "complete": false,
+      "sections": 9,
+      "updatedAt": "2026-12-11T12:09:26.923Z"
     }
   ],
   "common": [
@@ -1272,8 +1283,8 @@
       "2026-11-08": "Domingo XXXII del tiempo ordinario en el calendario CEE. Las variantes locales deben comprobarse."
     }
   },
-  "updatedAt": "2026-12-10T11:23:13.535Z",
+  "updatedAt": "2026-12-11T12:09:56.054Z",
   "availableFrom": "2026-11-05",
-  "availableTo": "2026-12-13",
-  "commonUpdatedAt": "2026-12-10T11:23:13.535Z"
+  "availableTo": "2026-12-14",
+  "commonUpdatedAt": "2026-12-11T12:09:56.053Z"
 }

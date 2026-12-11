@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:22:27.468Z",
+  "updatedAt": "2026-12-11T12:09:08.393Z",
   "source": "youtube-rss",
   "channels": [
     {
@@ -40,6 +40,40 @@
     }
   ],
   "items": [
+    {
+      "id": "youtube-A2xzboBYkYw",
+      "videoId": "A2xzboBYkYw",
+      "type": "music",
+      "source": "Gen Verde",
+      "author": "Gen Verde",
+      "title": "Manca poco al Natale. 💚",
+      "description": "Pieza musical obtenida del canal oficial.",
+      "url": "https://www.youtube.com/watch?v=A2xzboBYkYw",
+      "image": "https://i.ytimg.com/vi/A2xzboBYkYw/hqdefault.jpg",
+      "libraryId": "liturgy",
+      "external": true,
+      "verified": true,
+      "dynamic": true,
+      "tier": "main",
+      "publishedAt": "2026-12-10T16:32:31+00:00"
+    },
+    {
+      "id": "youtube-KWG8defZaqM",
+      "videoId": "KWG8defZaqM",
+      "type": "music",
+      "source": "Hakuna Group Music",
+      "author": "Hakuna Group Music",
+      "title": "Barcelona, on quedem?",
+      "description": "Pieza musical obtenida del canal oficial.",
+      "url": "https://www.youtube.com/watch?v=KWG8defZaqM",
+      "image": "https://i.ytimg.com/vi/KWG8defZaqM/hqdefault.jpg",
+      "libraryId": "liturgy",
+      "external": true,
+      "verified": true,
+      "dynamic": true,
+      "tier": "main",
+      "publishedAt": "2026-12-10T13:33:23+00:00"
+    },
     {
       "id": "youtube-Lb_1HnwWLJY",
       "videoId": "Lb_1HnwWLJY",

@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-10T11:22:21.034Z",
+  "updatedAt": "2026-12-11T12:09:02.361Z",
   "source": "https://www.spreaker.com/show/3226894/episodes/feed",
   "episodes": [
+    {
+      "title": "11-12-2026 La banda sonora de una vida - 10 Minutos con Jesús",
+      "publishedAt": "2026-12-11T07:00:02.000Z",
+      "description": "Ponte en presencia de Dios. Trata de hablar con Él. 10 minutos son 10 minutos aunque te puedas distraer. Llega hasta el final. Sé constante. El Espíritu Santo actúa “a fuego lento” y requiere constancia. Audios de 10 minutos que te ayudan a rezar. Un pasaje del Evangelio, una idea, una anécdota y un sacerdote que te habla y habla al Señor invitándote a compa",
+      "pageUrl": "https://www.spreaker.com/episode/11-12-2026-la-banda-sonora-de-una-vida-10-minutos-con-jesus--76982774",
+      "audioUrl": "https://api.spreaker.com/download/episode/76982774/11_12_2026_la_banda_sonora_vida_mf_185198692_feed_1.mp3",
+      "duration": "698",
+      "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
+    },
     {
       "title": "10-12-2026 La grandeza de lo pequeño - 10 Minutos con Jesús",
       "publishedAt": "2026-12-10T07:22:53.000Z",
@@ -171,15 +180,6 @@
       "pageUrl": "https://www.spreaker.com/episode/22-11-2026-el-rey-de-mi-vida-10-minutos-con-jesus--76507686",
       "audioUrl": "https://api.spreaker.com/download/episode/76507686/22_11_2026_el_rey_mi_vida_10_mf_184180792_feed_1.mp3",
       "duration": "637",
-      "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
-    },
-    {
-      "title": "21-11-2026 Presentación de María - 10 Minutos con Jesús",
-      "publishedAt": "2026-11-20T23:06:24.000Z",
-      "description": "Ponte en presencia de Dios. Trata de hablar con Él. 10 minutos son 10 minutos aunque te puedas distraer. Llega hasta el final. Sé constante. El Espíritu Santo actúa “a fuego lento” y requiere constancia. Audios de 10 minutos que te ayudan a rezar. Un pasaje del Evangelio, una idea, una anécdota y un sacerdote que te habla y habla al Señor invitándote a compa",
-      "pageUrl": "https://www.spreaker.com/episode/21-11-2026-presentacion-de-maria-10-minutos-con-jesus--76492159",
-      "audioUrl": "https://api.spreaker.com/download/episode/76492159/21_11_2026_presentacion_maria_10_minutos_con_mf_184151894_feed_1.mp3",
-      "duration": "712",
       "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
     }
   ]
