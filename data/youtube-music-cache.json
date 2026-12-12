@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T12:09:08.393Z",
+  "updatedAt": "2026-12-12T12:22:36.806Z",
   "source": "youtube-rss",
   "channels": [
     {
@@ -40,6 +40,40 @@
     }
   ],
   "items": [
+    {
+      "id": "youtube-VOokYpJtBCA",
+      "videoId": "VOokYpJtBCA",
+      "type": "music",
+      "source": "Nico Montero",
+      "author": "Nico Montero",
+      "title": "NICO MONTERO SANTA EL SEÑOR ES MI PASTOR EN ZARAGOZA, SALESIANAS. FESTIVAL ESPERANZARTE",
+      "description": "Pieza musical obtenida del canal oficial.",
+      "url": "https://www.youtube.com/watch?v=VOokYpJtBCA",
+      "image": "https://i.ytimg.com/vi/VOokYpJtBCA/hqdefault.jpg",
+      "libraryId": "liturgy",
+      "external": true,
+      "verified": true,
+      "dynamic": true,
+      "tier": "main",
+      "publishedAt": "2026-12-12T11:46:12+00:00"
+    },
+    {
+      "id": "youtube-vS2N6wAFsOI",
+      "videoId": "vS2N6wAFsOI",
+      "type": "music",
+      "source": "Gen Rosso",
+      "author": "Gen Rosso",
+      "title": "Gen Rosso - A Joy Reborn (Live Streaming \"The Reason We Care\")",
+      "description": "Pieza musical obtenida del canal oficial.",
+      "url": "https://www.youtube.com/watch?v=vS2N6wAFsOI",
+      "image": "https://i.ytimg.com/vi/vS2N6wAFsOI/hqdefault.jpg",
+      "libraryId": "liturgy",
+      "external": true,
+      "verified": true,
+      "dynamic": true,
+      "tier": "main",
+      "publishedAt": "2026-12-11T20:00:10+00:00"
+    },
     {
       "id": "youtube-A2xzboBYkYw",
       "videoId": "A2xzboBYkYw",
