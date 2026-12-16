@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-14T10:53:05.973Z",
+  "updatedAt": "2026-12-16T10:14:04.826Z",
   "source": "https://www.spreaker.com/show/3226894/episodes/feed",
   "episodes": [
+    {
+      "title": "16-12-2026 Veni, veni, Emmanuel! - 10 Minutos con Jesús",
+      "publishedAt": "2026-12-15T21:44:06.000Z",
+      "description": "Evangelio según san Lucas. (Lc 7, 19-23) En aquel tiempo, Juan, llamando a dos de sus discípulos, los envió al Señor diciendo: «¿Eres tú el que ha de venir, o tenemos que esperar a otro?». Los hombres se presentaron ante él y le dijeron: «Juan el Bautista nos ha mandado a ti para decirte: \"Eres tú el que ha de venir, o tenemos que esperar a otro?\"». En aquel",
+      "pageUrl": "https://www.spreaker.com/episode/16-12-2026-veni-veni-emmanuel-10-minutos-con-jesus--77084634",
+      "audioUrl": "https://api.spreaker.com/download/episode/77084634/16_12_2026_veni_veni_emmanuel_10_minutos_con_mf_185419786_feed_1.mp3",
+      "duration": "633",
+      "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
+    },
+    {
+      "title": "15-12-2026 Del dicho al hecho - 10 Minutos con Jesús",
+      "publishedAt": "2026-12-15T21:35:07.000Z",
+      "description": "Ponte en presencia de Dios. Trata de hablar con Él. 10 minutos son 10 minutos aunque te puedas distraer. Llega hasta el final. Sé constante. El Espíritu Santo actúa “a fuego lento” y requiere constancia. Audios de 10 minutos que te ayudan a rezar. Un pasaje del Evangelio, una idea, una anécdota y un sacerdote que te habla y habla al Señor invitándote a compa",
+      "pageUrl": "https://www.spreaker.com/episode/15-12-2026-del-dicho-al-hecho-10-minutos-con-jesus--77084635",
+      "audioUrl": "https://api.spreaker.com/download/episode/77084635/15_12_2026_del_dicho_al_hecho_10_minutos_mf_185419761_feed_1.mp3",
+      "duration": "608",
+      "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
+    },
     {
       "title": "14-12-2026 Gracias Padre - 10 Minutos con Jesús",
       "publishedAt": "2026-12-13T21:59:23.000Z",
@@ -162,24 +180,6 @@
       "pageUrl": "https://www.spreaker.com/episode/27-11-2026-el-dios-que-alegra-mi-juventud-iii-10-minutos-con-jesus--76642255",
       "audioUrl": "https://api.spreaker.com/download/episode/76642255/27_11_2026_el_dios_alegra_mi_juventud_iii_mf_184472015_feed_1.mp3",
       "duration": "706",
-      "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
-    },
-    {
-      "title": "26-11-2026 Pregunta de examen final - 10 Minutos con Jesús",
-      "publishedAt": "2026-11-25T22:22:19.000Z",
-      "description": "Ponte en presencia de Dios. Trata de hablar con Él. 10 minutos son 10 minutos aunque te puedas distraer. Llega hasta el final. Sé constante. El Espíritu Santo actúa “a fuego lento” y requiere constancia. Audios de 10 minutos que te ayudan a rezar. Un pasaje del Evangelio, una idea, una anécdota y un sacerdote que te habla y habla al Señor invitándote a compa",
-      "pageUrl": "https://www.spreaker.com/episode/26-11-2026-pregunta-de-examen-final-10-minutos-con-jesus--76605938",
-      "audioUrl": "https://api.spreaker.com/download/episode/76605938/26_11_2026_pregunta_examen_final_10_minutos_mf_184409250_feed_1.mp3",
-      "duration": "602",
-      "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
-    },
-    {
-      "title": "25-11-2026 Persevera - 10 Minutos con Jesús",
-      "publishedAt": "2026-11-25T22:19:34.000Z",
-      "description": "Ponte en presencia de Dios. Trata de hablar con Él. 10 minutos son 10 minutos aunque te puedas distraer. Llega hasta el final. Sé constante. El Espíritu Santo actúa “a fuego lento” y requiere constancia. Audios de 10 minutos que te ayudan a rezar. Un pasaje del Evangelio, una idea, una anécdota y un sacerdote que te habla y habla al Señor invitándote a compa",
-      "pageUrl": "https://www.spreaker.com/episode/25-11-2026-persevera-10-minutos-con-jesus--76605940",
-      "audioUrl": "https://api.spreaker.com/download/episode/76605940/25_11_2026_persevera_10_minutos_jesus_mf_184409248_feed_1.mp3",
-      "duration": "644",
       "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
     }
   ]

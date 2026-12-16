@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T12:22:36.806Z",
+  "updatedAt": "2026-12-16T10:14:10.904Z",
   "source": "youtube-rss",
   "channels": [
     {
@@ -40,6 +40,23 @@
     }
   ],
   "items": [
+    {
+      "id": "youtube-lumFhrTT-Io",
+      "videoId": "lumFhrTT-Io",
+      "type": "music",
+      "source": "Hakuna Group Music",
+      "author": "Hakuna Group Music",
+      "title": "Hakuna Group Music - Roca (Lyric Video Oficial)",
+      "description": "Pieza musical obtenida del canal oficial.",
+      "url": "https://www.youtube.com/watch?v=lumFhrTT-Io",
+      "image": "https://i.ytimg.com/vi/lumFhrTT-Io/hqdefault.jpg",
+      "libraryId": "liturgy",
+      "external": true,
+      "verified": true,
+      "dynamic": true,
+      "tier": "main",
+      "publishedAt": "2026-12-15T23:00:12+00:00"
+    },
     {
       "id": "youtube-VOokYpJtBCA",
       "videoId": "VOokYpJtBCA",
