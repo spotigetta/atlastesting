@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-16T10:14:04.826Z",
+  "updatedAt": "2026-12-17T03:21:50.707Z",
   "source": "https://www.spreaker.com/show/3226894/episodes/feed",
   "episodes": [
+    {
+      "title": "17-12-2026 Una historia imperfecta, como la mía - 10 Minutos con Jesús",
+      "publishedAt": "2026-12-16T21:04:16.000Z",
+      "description": "Del Evangelio según san Mateo Libro del origen de Jesucristo, hijo de David, hijo de Abrahán. Abrahán engendró a Isaac, Isaac engendró a Jacob, Jacob engendró a Judá y a sus hermanos. Judá engendró, de Tamar, a Fares y a Zará, Fares engendró a Esrón, Esrón engendró a Arán, Arán engendró a Aminadab, Aminadab engendró a Naasón, Naasón engendró a Salmón, Salmón",
+      "pageUrl": "https://www.spreaker.com/episode/17-12-2026-una-historia-imperfecta-como-la-mia-10-minutos-con-jesus--77103216",
+      "audioUrl": "https://api.spreaker.com/download/episode/77103216/17_12_2026_una_historia_imperfecta_como_mia_mf_185494253_feed_1.mp3",
+      "duration": "587",
+      "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
+    },
     {
       "title": "16-12-2026 Veni, veni, Emmanuel! - 10 Minutos con Jesús",
       "publishedAt": "2026-12-15T21:44:06.000Z",
@@ -171,15 +180,6 @@
       "pageUrl": "https://www.spreaker.com/episode/28-11-2026-preparados-para-ser-fieles-10-minutos-con-jesus--76651742",
       "audioUrl": "https://api.spreaker.com/download/episode/76651742/28_11_2026_preparados_para_ser_fieles_10_minutos_mf_184498748_feed_1.mp3",
       "duration": "599",
-      "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
-    },
-    {
-      "title": "27-11-2026 El Dios que alegra mi juventud (III) - 10 Minutos con Jesús",
-      "publishedAt": "2026-11-27T07:52:42.000Z",
-      "description": "Ponte en presencia de Dios. Trata de hablar con Él. 10 minutos son 10 minutos aunque te puedas distraer. Llega hasta el final. Sé constante. El Espíritu Santo actúa “a fuego lento” y requiere constancia. Audios de 10 minutos que te ayudan a rezar. Un pasaje del Evangelio, una idea, una anécdota y un sacerdote que te habla y habla al Señor invitándote a compa",
-      "pageUrl": "https://www.spreaker.com/episode/27-11-2026-el-dios-que-alegra-mi-juventud-iii-10-minutos-con-jesus--76642255",
-      "audioUrl": "https://api.spreaker.com/download/episode/76642255/27_11_2026_el_dios_alegra_mi_juventud_iii_mf_184472015_feed_1.mp3",
-      "duration": "706",
       "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
     }
   ]

@@ -461,7 +461,7 @@
       "hoursComplete": true,
       "complete": true,
       "sections": 10,
-      "updatedAt": "2026-12-16T10:14:18.171Z"
+      "updatedAt": "2026-12-17T03:21:59.807Z"
     },
     {
       "date": "2026-12-18",
@@ -472,7 +472,7 @@
       "hoursComplete": true,
       "complete": true,
       "sections": 10,
-      "updatedAt": "2026-12-16T10:14:23.596Z"
+      "updatedAt": "2026-12-17T03:22:06.329Z"
     },
     {
       "date": "2026-12-19",
@@ -483,7 +483,18 @@
       "hoursComplete": true,
       "complete": true,
       "sections": 10,
-      "updatedAt": "2026-12-16T10:14:29.087Z"
+      "updatedAt": "2026-12-17T03:22:13.321Z"
+    },
+    {
+      "date": "2026-12-20",
+      "file": "data/liturgy/days/2026-12-20.json",
+      "sourceCelebration": "IV Domingo de Adviento (Año B) 4ª semana",
+      "calendarStatus": "unverified",
+      "calendarReason": "Fecha comprobada en iBreviary. El proveedor no identifica la edición ni permite seleccionar el calendario propio de España. Puede omitir celebraciones españolas o diocesanas. No se han calculado rangos ni primeras vísperas.",
+      "hoursComplete": true,
+      "complete": true,
+      "sections": 10,
+      "updatedAt": "2026-12-17T03:22:19.465Z"
     }
   ],
   "common": [
@@ -1338,8 +1349,8 @@
       "2026-11-08": "Domingo XXXII del tiempo ordinario en el calendario CEE. Las variantes locales deben comprobarse."
     }
   },
-  "updatedAt": "2026-12-16T10:15:00.586Z",
+  "updatedAt": "2026-12-17T03:22:52.283Z",
   "availableFrom": "2026-11-05",
-  "availableTo": "2026-12-19",
-  "commonUpdatedAt": "2026-12-16T10:15:00.585Z"
+  "availableTo": "2026-12-20",
+  "commonUpdatedAt": "2026-12-17T03:22:52.282Z"
 }
