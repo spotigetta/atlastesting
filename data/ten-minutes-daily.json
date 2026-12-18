@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-17T03:21:50.707Z",
+  "updatedAt": "2026-12-18T02:31:42.876Z",
   "source": "https://www.spreaker.com/show/3226894/episodes/feed",
   "episodes": [
+    {
+      "title": "18-12-2026 San José ¡qué grande! - 10 Minutos con Jesús",
+      "publishedAt": "2026-12-17T23:43:54.000Z",
+      "description": "Mateo 1, 18-24 La generación de Jesucristo fue de esta manera: María, su madre, estaba desposada con José y, antes de vivir juntos, resultó que ella esperaba un hijo por obra del Espíritu Santo. José, su esposo, como era justo y no quería difamarla, decidió repudiarla en privado. Pero, apenas había tomado esta resolución, se le apareció en sueños un ángel de",
+      "pageUrl": "https://www.spreaker.com/episode/18-12-2026-san-jose-que-grande-10-minutos-con-jesus--77123169",
+      "audioUrl": "https://api.spreaker.com/download/episode/77123169/18_12_2026_san_jose_que_grande_10_minutos_mf_185547252_feed_1.mp3",
+      "duration": "597",
+      "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
+    },
     {
       "title": "17-12-2026 Una historia imperfecta, como la mía - 10 Minutos con Jesús",
       "publishedAt": "2026-12-16T21:04:16.000Z",
@@ -171,15 +180,6 @@
       "pageUrl": "https://www.spreaker.com/episode/29-11-2026-todos-somos-obra-de-tu-mano-10-minutos-con-jesus--76672813",
       "audioUrl": "https://api.spreaker.com/download/episode/76672813/29_11_2026_todos_somos_obra_tu_mano_mf_184525612_feed_1.mp3",
       "duration": "592",
-      "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
-    },
-    {
-      "title": "28-11-2026 Preparados para ser fieles - 10 Minutos con Jesús",
-      "publishedAt": "2026-11-27T23:11:32.000Z",
-      "description": "Ponte en presencia de Dios. Trata de hablar con Él. 10 minutos son 10 minutos aunque te puedas distraer. Llega hasta el final. Sé constante. El Espíritu Santo actúa “a fuego lento” y requiere constancia. Audios de 10 minutos que te ayudan a rezar. Un pasaje del Evangelio, una idea, una anécdota y un sacerdote que te habla y habla al Señor invitándote a compa",
-      "pageUrl": "https://www.spreaker.com/episode/28-11-2026-preparados-para-ser-fieles-10-minutos-con-jesus--76651742",
-      "audioUrl": "https://api.spreaker.com/download/episode/76651742/28_11_2026_preparados_para_ser_fieles_10_minutos_mf_184498748_feed_1.mp3",
-      "duration": "599",
       "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
     }
   ]
