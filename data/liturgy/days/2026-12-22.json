@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-22",
+  "updatedAt": "2026-12-19T02:24:02.292Z",
+  "sections": [
+    {
+      "id": "oficio",
+      "title": "Oficio de lectura",
+      "category": "horas",
+      "dateScope": "2026-12-22",
+      "object": "data/liturgy/objects/93e7f2d88124356adacd9adeaf8bf6ca61408f7b5ae3a077b3f2790243aad1d0.json",
+      "sha256": "93e7f2d88124356adacd9adeaf8bf6ca61408f7b5ae3a077b3f2790243aad1d0",
+      "sourceUrl": "https://www.ibreviary.com/m2/breviario.php?s=ufficio_delle_letture",
+      "words": 2033
+    },
+    {
+      "id": "laudes",
+      "title": "Laudes",
+      "category": "horas",
+      "dateScope": "2026-12-22",
+      "object": "data/liturgy/objects/96baaff18bd935c903f05dfc7857a7b75fab9a1b353da69fd49011b36f9ef30d.json",
+      "sha256": "96baaff18bd935c903f05dfc7857a7b75fab9a1b353da69fd49011b36f9ef30d",
+      "sourceUrl": "https://www.ibreviary.com/m2/breviario.php?s=lodi",
+      "words": 1787
+    },
+    {
+      "id": "intermedia",
+      "title": "Hora intermedia",
+      "category": "horas",
+      "dateScope": "2026-12-22",
+      "object": "data/liturgy/objects/91cacdcf34d721632d4fa3161a5a754c02d6e4874741ee7e60ac6e12309aebf9.json",
+      "sha256": "91cacdcf34d721632d4fa3161a5a754c02d6e4874741ee7e60ac6e12309aebf9",
+      "sourceUrl": "https://www.ibreviary.com/m2/breviario.php?s=ora_media",
+      "words": 1027
+    },
+    {
+      "id": "visperas",
+      "title": "Vísperas",
+      "category": "horas",
+      "dateScope": "2026-12-22",
+      "object": "data/liturgy/objects/a1747f4e5ca9a356f945fd933ec95c920559a19fc599f4cd413b3efcde264c0d.json",
+      "sha256": "a1747f4e5ca9a356f945fd933ec95c920559a19fc599f4cd413b3efcde264c0d",
+      "sourceUrl": "https://www.ibreviary.com/m2/breviario.php?s=vespri",
+      "words": 1251
+    },
+    {
+      "id": "completas",
+      "title": "Completas",
+      "category": "horas",
+      "dateScope": "2026-12-22",
+      "object": "data/liturgy/objects/e08417df6ced08c8c35bb15cee4d94e0d36139f818f502d58adbfa18fe6a163d.json",
+      "sha256": "e08417df6ced08c8c35bb15cee4d94e0d36139f818f502d58adbfa18fe6a163d",
+      "sourceUrl": "https://www.ibreviary.com/m2/breviario.php?s=compieta",
+      "words": 794
+    },
+    {
+      "id": "entrada",
+      "title": "Antífona de entrada y colecta",
+      "category": "misa",
+      "dateScope": "2026-12-22",
+      "object": "data/liturgy/objects/1124a22cb75ff5b5684a6567bb4f8108130662b66bf0a958153d1a62849294da.json",
+      "sha256": "1124a22cb75ff5b5684a6567bb4f8108130662b66bf0a958153d1a62849294da",
+      "sourceUrl": "https://www.ibreviary.com/m2/letture.php?s=antifona_e_colletta",
+      "words": 68
+    },
+    {
+      "id": "lecturas",
+      "title": "Lecturas de la misa",
+      "category": "misa",
+      "dateScope": "2026-12-22",
+      "object": "data/liturgy/objects/3c6417bbb0e94e5e0621fe6cfb6820f181c51dcbaf9cd720e65a9690b1cd75df.json",
+      "sha256": "3c6417bbb0e94e5e0621fe6cfb6820f181c51dcbaf9cd720e65a9690b1cd75df",
+      "sourceUrl": "https://www.ibreviary.com/m2/letture.php?s=letture",
+      "words": 467
+    },
+    {
+      "id": "ofrendas",
+      "title": "Oración sobre las ofrendas",
+      "category": "misa",
+      "dateScope": "2026-12-22",
+      "object": "data/liturgy/objects/68d2f8547b09ba57b0b7cff86fb3676954a47a1f039cf1ffa2ec208930afa92e.json",
+      "sha256": "68d2f8547b09ba57b0b7cff86fb3676954a47a1f039cf1ffa2ec208930afa92e",
+      "sourceUrl": "https://www.ibreviary.com/m2/letture.php?s=sulle_offerte",
+      "words": 36
+    },
+    {
+      "id": "prefacio-dia",
+      "title": "Prefacio del día",
+      "category": "misa",
+      "dateScope": "2026-12-22",
+      "object": "data/liturgy/objects/bc1ffa827b14da6e857e0f4e55064b2c4d06fe03c7bea9a3b85324cd180f7c6d.json",
+      "sha256": "bc1ffa827b14da6e857e0f4e55064b2c4d06fe03c7bea9a3b85324cd180f7c6d",
+      "sourceUrl": "https://www.ibreviary.com/m2/letture.php?s=prefazio",
+      "words": 176
+    },
+    {
+      "id": "comunion",
+      "title": "Comunión y oración final",
+      "category": "misa",
+      "dateScope": "2026-12-22",
+      "object": "data/liturgy/objects/485d1455d614aefa88e43b4aa8d17e51e5970bdffd5b4866a3a7da1b9f104ece.json",
+      "sha256": "485d1455d614aefa88e43b4aa8d17e51e5970bdffd5b4866a3a7da1b9f104ece",
+      "sourceUrl": "https://www.ibreviary.com/m2/letture.php?s=antifona_ed_orazione_dopo_comunione",
+      "words": 64
+    }
+  ],
+  "errors": [],
+  "sourceCelebration": "22 de diciembre",
+  "confirmedProviderDate": "2026-12-22",
+  "calendarNotice": "Fecha comprobada en iBreviary. El proveedor no identifica la edición ni permite seleccionar el calendario propio de España. Puede omitir celebraciones españolas o diocesanas. No se han calculado rangos ni primeras vísperas.",
+  "calendarStatus": "unverified",
+  "calendarReason": "Fecha comprobada en iBreviary. El proveedor no identifica la edición ni permite seleccionar el calendario propio de España. Puede omitir celebraciones españolas o diocesanas. No se han calculado rangos ni primeras vísperas.",
+  "hoursComplete": true,
+  "complete": true
+}
