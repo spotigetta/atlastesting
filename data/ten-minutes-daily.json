@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-19T02:23:40.212Z",
+  "updatedAt": "2026-12-20T02:01:27.762Z",
   "source": "https://www.spreaker.com/show/3226894/episodes/feed",
   "episodes": [
+    {
+      "title": "20-12-2026 ¿Qué figura del Belén eres tú en tu familia? - 10 Minutos con Jesús",
+      "publishedAt": "2026-12-19T21:02:51.000Z",
+      "description": "Evangelio (Lc 1,26-38) En el sexto mes fue enviado el ángel Gabriel de parte de Dios a una ciudad de Galilea llamada Nazaret, a una virgen desposada con un varón que se llamaba José, de la casa de David. La virgen se llamaba María. Y entró donde ella estaba y le dijo: — Dios te salve, llena de gracia, el Señor es contigo. Ella se turbó al oír estas palabras,",
+      "pageUrl": "https://www.spreaker.com/episode/20-12-2026-que-figura-del-belen-eres-tu-en-tu-familia-10-minutos-con-jesus--77152337",
+      "audioUrl": "https://api.spreaker.com/download/episode/77152337/20_12_2026_que_figura_del_belen_eres_tu_en_mf_185625162_feed_1.mp3",
+      "duration": "601",
+      "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
+    },
     {
       "title": "19-12-2026 ¡Oh! - 10 Minutos con Jesús",
       "publishedAt": "2026-12-18T21:27:42.000Z",
@@ -171,15 +180,6 @@
       "pageUrl": "https://www.spreaker.com/episode/01-12-2026-he-aqui-la-esclava-del-senor-10-minutos-con-jesus--76707792",
       "audioUrl": "https://api.spreaker.com/download/episode/76707792/01_12_2026_he_aqui_esclava_del_sen_or_10_mf_184610890_feed_1.mp3",
       "duration": "608",
-      "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
-    },
-    {
-      "title": "30-11-2026 ¿Cómo se hará eso, si no conozco varón? - 10 Minutos con Jesús",
-      "publishedAt": "2026-11-29T22:11:13.000Z",
-      "description": "Ponte en presencia de Dios. Trata de hablar con Él. 10 minutos son 10 minutos aunque te puedas distraer. Llega hasta el final. Sé constante. El Espíritu Santo actúa “a fuego lento” y requiere constancia. Audios de 10 minutos que te ayudan a rezar. Un pasaje del Evangelio, una idea, una anécdota y un sacerdote que te habla y habla al Señor invitándote a compa",
-      "pageUrl": "https://www.spreaker.com/episode/30-11-2026-como-se-hara-eso-si-no-conozco-varon-10-minutos-con-jesus--76685848",
-      "audioUrl": "https://api.spreaker.com/download/episode/76685848/30_11_2026_como_se_hara_eso_si_no_conozco_mf_184555784_feed_1.mp3",
-      "duration": "611",
       "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
     }
   ]

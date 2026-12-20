@@ -494,7 +494,7 @@
       "hoursComplete": true,
       "complete": true,
       "sections": 10,
-      "updatedAt": "2026-12-19T02:23:53.653Z"
+      "updatedAt": "2026-12-20T02:01:35.755Z"
     },
     {
       "date": "2026-12-21",
@@ -505,7 +505,7 @@
       "hoursComplete": true,
       "complete": true,
       "sections": 10,
-      "updatedAt": "2026-12-19T02:23:56.915Z"
+      "updatedAt": "2026-12-20T02:01:39.473Z"
     },
     {
       "date": "2026-12-22",
@@ -516,7 +516,18 @@
       "hoursComplete": true,
       "complete": true,
       "sections": 10,
-      "updatedAt": "2026-12-19T02:24:02.292Z"
+      "updatedAt": "2026-12-20T02:01:45.971Z"
+    },
+    {
+      "date": "2026-12-23",
+      "file": "data/liturgy/days/2026-12-23.json",
+      "sourceCelebration": "23 de diciembre",
+      "calendarStatus": "unverified",
+      "calendarReason": "Fecha comprobada en iBreviary. El proveedor no identifica la edición ni permite seleccionar el calendario propio de España. Puede omitir celebraciones españolas o diocesanas. No se han calculado rangos ni primeras vísperas.",
+      "hoursComplete": true,
+      "complete": true,
+      "sections": 10,
+      "updatedAt": "2026-12-20T02:01:52.370Z"
     }
   ],
   "common": [
@@ -1371,8 +1382,8 @@
       "2026-11-08": "Domingo XXXII del tiempo ordinario en el calendario CEE. Las variantes locales deben comprobarse."
     }
   },
-  "updatedAt": "2026-12-19T02:24:29.508Z",
+  "updatedAt": "2026-12-20T02:02:24.502Z",
   "availableFrom": "2026-11-05",
-  "availableTo": "2026-12-22",
-  "commonUpdatedAt": "2026-12-19T02:24:29.507Z"
+  "availableTo": "2026-12-23",
+  "commonUpdatedAt": "2026-12-20T02:02:24.501Z"
 }
