@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-20T02:01:27.762Z",
+  "updatedAt": "2026-12-21T02:23:22.623Z",
   "source": "https://www.spreaker.com/show/3226894/episodes/feed",
   "episodes": [
+    {
+      "title": "21-12-2026 El encuentro entre dos amigas - 10 Minutos con Jesús",
+      "publishedAt": "2026-12-20T21:01:47.000Z",
+      "description": "(Lc 1, 39-45) En aquellos días, María se levantó y se puso en camino de prisa hacia la montaña, a una ciudad de Judá; entró en casa de Zacarías y saludó a Isabel. Aconteció que, en cuanto Isabel oyó el saludo de María, saltó la criatura en su vientre. Se llenó Isabel de Espíritu Santo y, levantando la voz, exclamó: «¡Bendita tú entre las mujeres, y bendito e",
+      "pageUrl": "https://www.spreaker.com/episode/21-12-2026-el-encuentro-entre-dos-amigas-10-minutos-con-jesus--77165458",
+      "audioUrl": "https://api.spreaker.com/download/episode/77165458/21_12_2026_el_encuentro_entre_dos_amigas_10_mf_185655612_feed_1.mp3",
+      "duration": "739",
+      "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
+    },
     {
       "title": "20-12-2026 ¿Qué figura del Belén eres tú en tu familia? - 10 Minutos con Jesús",
       "publishedAt": "2026-12-19T21:02:51.000Z",
@@ -171,15 +180,6 @@
       "pageUrl": "https://www.spreaker.com/episode/02-12-2026-se-alegra-mi-espiritu-10-minutos-con-jesus--76737846",
       "audioUrl": "https://api.spreaker.com/download/episode/76737846/02_12_2026_se_alegra_mi_espiritu_10_minutos_mf_184689552_feed_1.mp3",
       "duration": "759",
-      "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
-    },
-    {
-      "title": "01-12-2026 He aquí la esclava del Señor- 10 Minutos con Jesús",
-      "publishedAt": "2026-11-30T21:49:43.000Z",
-      "description": "Ponte en presencia de Dios. Trata de hablar con Él. 10 minutos son 10 minutos aunque te puedas distraer. Llega hasta el final. Sé constante. El Espíritu Santo actúa “a fuego lento” y requiere constancia. Audios de 10 minutos que te ayudan a rezar. Un pasaje del Evangelio, una idea, una anécdota y un sacerdote que te habla y habla al Señor invitándote a compa",
-      "pageUrl": "https://www.spreaker.com/episode/01-12-2026-he-aqui-la-esclava-del-senor-10-minutos-con-jesus--76707792",
-      "audioUrl": "https://api.spreaker.com/download/episode/76707792/01_12_2026_he_aqui_esclava_del_sen_or_10_mf_184610890_feed_1.mp3",
-      "duration": "608",
       "imageUrl": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/3dac0196df9e8347cdea21f91d786706.jpg"
     }
   ]

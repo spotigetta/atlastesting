@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T02:01:35.585Z",
+  "generatedAt": "2026-12-21T02:23:29.577Z",
   "source": "https://opusdei.org/es/meditation/",
   "rightsPolicy": "Reproducción autorizada por el titular para Atlas Mercabá.",
   "records": [
@@ -3704,8 +3704,8 @@
   },
   "failures": [
     {
-      "date": "2026-12-20",
-      "url": "https://opusdei.org/es/meditation/2026-12-20/",
+      "date": "2026-12-21",
+      "url": "https://opusdei.org/es/meditation/2026-12-21/",
       "error": "HTTP 403"
     }
   ]
