@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T02:23:27.948Z",
+  "updatedAt": "2026-12-22T03:59:33.652Z",
   "source": "youtube-rss",
   "channels": [
     {
@@ -334,6 +334,57 @@
     }
   ],
   "items": [
+    {
+      "id": "youtube-1WxbnMmFKaQ",
+      "videoId": "1WxbnMmFKaQ",
+      "type": "video",
+      "source": "Scott Hahn",
+      "author": "Scott Hahn",
+      "title": "What is Hope? | Fr. Mike Schmitz",
+      "description": "Vídeo reciente del canal configurado en Atlas.",
+      "url": "https://www.youtube.com/watch?v=1WxbnMmFKaQ",
+      "image": "https://i.ytimg.com/vi/1WxbnMmFKaQ/hqdefault.jpg",
+      "libraryId": "doctrine",
+      "external": true,
+      "verified": true,
+      "dynamic": true,
+      "tier": "main",
+      "publishedAt": "2026-12-22T00:46:14+00:00"
+    },
+    {
+      "id": "youtube-iWCkNZcpEZM",
+      "videoId": "iWCkNZcpEZM",
+      "type": "video",
+      "source": "Scott Hahn",
+      "author": "Scott Hahn",
+      "title": "How to Have Hope Amidst Your Suffering | Fr. Mike Schmitz",
+      "description": "Vídeo reciente del canal configurado en Atlas.",
+      "url": "https://www.youtube.com/watch?v=iWCkNZcpEZM",
+      "image": "https://i.ytimg.com/vi/iWCkNZcpEZM/hqdefault.jpg",
+      "libraryId": "doctrine",
+      "external": true,
+      "verified": true,
+      "dynamic": true,
+      "tier": "main",
+      "publishedAt": "2026-12-21T16:57:27+00:00"
+    },
+    {
+      "id": "youtube-CfYVVSdGWMA",
+      "videoId": "CfYVVSdGWMA",
+      "type": "video",
+      "source": "Hallow: Prayer & Meditation",
+      "author": "Hallow: Prayer & Meditation",
+      "title": "Show Me the Way | Gary Sinise on It's a Wonderful Life",
+      "description": "Vídeo reciente del canal configurado en Atlas.",
+      "url": "https://www.youtube.com/watch?v=CfYVVSdGWMA",
+      "image": "https://i.ytimg.com/vi/CfYVVSdGWMA/hqdefault.jpg",
+      "libraryId": "doctrine",
+      "external": true,
+      "verified": true,
+      "dynamic": true,
+      "tier": "main",
+      "publishedAt": "2026-12-21T14:30:32+00:00"
+    },
     {
       "id": "youtube-LeX9xCKRKRI",
       "videoId": "LeX9xCKRKRI",
@@ -42782,87 +42833,100 @@
       "dynamic": true,
       "tier": "main",
       "publishedAt": "2026-10-06T17:30:20+00:00"
-    },
-    {
-      "id": "youtube-po4QgaM1wk4",
-      "videoId": "po4QgaM1wk4",
-      "type": "video",
-      "source": "EWTN Español",
-      "author": "EWTN Español",
-      "title": "EN VIVO | Encuentro con el Papa León XIV en el Vaticano |10 años de Amoris laetitia | 7 octubre 2026",
-      "description": "Vídeo reciente del canal configurado en Atlas.",
-      "url": "https://www.youtube.com/watch?v=po4QgaM1wk4",
-      "image": "https://i.ytimg.com/vi/po4QgaM1wk4/hqdefault.jpg",
-      "libraryId": "doctrine",
-      "external": true,
-      "verified": true,
-      "dynamic": true,
-      "tier": "main",
-      "publishedAt": "2026-10-06T17:04:02+00:00"
-    },
-    {
-      "id": "youtube-nMurk4pRJsI",
-      "videoId": "nMurk4pRJsI",
-      "type": "video",
-      "source": "Simon Sinek",
-      "author": "Simon Sinek",
-      "title": "How To Make the Best Decision | Arthur Brooks and Simon Sinek | A Bit of Optimism",
-      "description": "Vídeo reciente del canal configurado en Atlas.",
-      "url": "https://www.youtube.com/watch?v=nMurk4pRJsI",
-      "image": "https://i.ytimg.com/vi/nMurk4pRJsI/hqdefault.jpg",
-      "libraryId": "doctrine",
-      "external": true,
-      "verified": true,
-      "dynamic": true,
-      "tier": "main",
-      "publishedAt": "2026-10-06T16:07:40+00:00"
-    },
-    {
-      "id": "youtube-13ztmuYzDnE",
-      "videoId": "13ztmuYzDnE",
-      "type": "video",
-      "source": "10 minutos con Jesús",
-      "author": "10 minutos con Jesús",
-      "title": "10 minutes avec Jésus. Indéchirable. (7-10-2026)",
-      "description": "Vídeo reciente del canal configurado en Atlas.",
-      "url": "https://www.youtube.com/watch?v=13ztmuYzDnE",
-      "image": "https://i.ytimg.com/vi/13ztmuYzDnE/hqdefault.jpg",
-      "libraryId": "doctrine",
-      "external": true,
-      "verified": true,
-      "dynamic": true,
-      "tier": "main",
-      "publishedAt": "2026-10-06T16:00:32+00:00"
     }
   ],
   "failures": [
     {
+      "source": "Opus Dei",
+      "error": "503 www.youtube.com"
+    },
+    {
       "source": "Ecclesia COPE",
       "error": "404 www.youtube.com"
+    },
+    {
+      "source": "Se Buscan Rebeldes",
+      "error": "503 www.youtube.com"
     },
     {
       "source": "ROME REPORTS en Español",
       "error": "fetch failed"
     },
     {
+      "source": "Bishop Robert Barron",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Catholic Stuff",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Fundación CARF",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Bosco Films",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "QNTLC",
+      "error": "503 www.youtube.com"
+    },
+    {
       "source": "ACI Prensa",
       "error": "404 www.youtube.com"
+    },
+    {
+      "source": "Jordan B. Peterson",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Luis Gutiérrez Rojas",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Marian Rojas-Estapé",
+      "error": "503 www.youtube.com"
     },
     {
       "source": "Víctor Küppers",
       "error": "No se encontró el identificador del canal"
     },
     {
+      "source": "It's Time To Think",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Dr. Arthur Brooks",
+      "error": "503 www.youtube.com"
+    },
+    {
       "source": "María Calvo",
       "error": "No se encontró el identificador del canal"
     },
     {
+      "source": "Rafa Lafuente",
+      "error": "503 www.youtube.com"
+    },
+    {
       "source": "Pep Borrell",
-      "error": "No se encontró el identificador del canal"
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Ricardo Piñero",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Ricardo Calleja",
+      "error": "503 www.youtube.com"
     },
     {
       "source": "Ana Iris Simón",
       "error": "No se encontró el identificador del canal"
+    },
+    {
+      "source": "Leopoldo Abadía",
+      "error": "503 www.youtube.com"
     },
     {
       "source": "Gregorio Luri",
@@ -42873,8 +42937,44 @@
       "error": "No se encontró el identificador del canal"
     },
     {
+      "source": "Álvaro González-Alorda",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Mario Alonso Puig",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "AUTE",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Sin Medias Tintas",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "EWTN España",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Álex Rovira",
+      "error": "503 www.youtube.com"
+    },
+    {
       "source": "Nuccio Ordine",
       "error": "No se encontró el identificador del canal"
+    },
+    {
+      "source": "Álvaro Bilbao",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "María Álvarez de las Asturias",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Pablo Blanco Sarto",
+      "error": "503 www.youtube.com"
     },
     {
       "source": "Peter Kreeft",
@@ -42885,24 +42985,112 @@
       "error": "No se encontró el identificador del canal"
     },
     {
+      "source": "Marcelo Gullo Omodeo",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Jesús Silva Castignani",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Cura de Toledo",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Stephen Covey Principles HQ",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Simon Sinek",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Juan Arana",
+      "error": "503 www.youtube.com"
+    },
+    {
       "source": "Aquilino Polaino",
       "error": "No se encontró el identificador del canal"
+    },
+    {
+      "source": "Catherine L'Ecuyer",
+      "error": "503 www.youtube.com"
     },
     {
       "source": "José Ramón Ayllón",
       "error": "No se encontró el identificador del canal"
     },
     {
+      "source": "EWTN Español",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Vatican News Español",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Hakuna Group Music",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "10 minutos con Jesús",
+      "error": "503 www.youtube.com"
+    },
+    {
       "source": "Meditaciones en español",
       "error": "No se encontró el identificador del canal"
+    },
+    {
+      "source": "The Rest Is History",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "ISCR Universidad de Navarra",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "The Catholic Talk Show",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Facultad de Teología UNAV",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Francisco Ugarte",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Francisco Insa",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Alfonso Aguiló",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Emilio Duró",
+      "error": "503 www.youtube.com"
     },
     {
       "source": "Fernando García de Cortázar",
       "error": "No se encontró el identificador del canal"
     },
     {
+      "source": "Rafa Guerrero",
+      "error": "503 www.youtube.com"
+    },
+    {
+      "source": "Rafael Santandreu",
+      "error": "503 www.youtube.com"
+    },
+    {
       "source": "Higinio Marín",
       "error": "No se encontró el identificador del canal"
+    },
+    {
+      "source": "Andrew Huberman",
+      "error": "503 www.youtube.com"
     }
   ]
 }

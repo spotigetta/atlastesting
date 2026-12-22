@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-21T02:23:29.459Z",
+  "updatedAt": "2026-12-22T03:59:35.456Z",
   "providers": [
     {
       "provider": "video",
       "ok": true,
-      "live": 708,
+      "live": 30,
       "total": 2500,
-      "failures": 17
+      "failures": 64
     },
     {
       "provider": "music",
-      "ok": true,
-      "live": 96,
+      "ok": false,
+      "live": 0,
       "total": 183,
-      "failures": 0
+      "failures": 8
     },
     {
       "provider": "editorial",
