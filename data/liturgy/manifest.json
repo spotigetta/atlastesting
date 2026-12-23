@@ -527,7 +527,7 @@
       "hoursComplete": true,
       "complete": true,
       "sections": 10,
-      "updatedAt": "2026-12-22T03:59:42.476Z"
+      "updatedAt": "2026-12-23T03:27:56.482Z"
     },
     {
       "date": "2026-12-24",
@@ -538,7 +538,7 @@
       "hoursComplete": true,
       "complete": true,
       "sections": 10,
-      "updatedAt": "2026-12-22T03:59:47.707Z"
+      "updatedAt": "2026-12-23T03:28:03.860Z"
     },
     {
       "date": "2026-12-25",
@@ -549,7 +549,18 @@
       "hoursComplete": true,
       "complete": true,
       "sections": 10,
-      "updatedAt": "2026-12-22T03:59:52.913Z"
+      "updatedAt": "2026-12-23T03:28:09.551Z"
+    },
+    {
+      "date": "2026-12-26",
+      "file": "data/liturgy/days/2026-12-26.json",
+      "sourceCelebration": "26 de diciembre - II día de la Octava de Navidad",
+      "calendarStatus": "unverified",
+      "calendarReason": "Fecha comprobada en iBreviary. El proveedor no identifica la edición ni permite seleccionar el calendario propio de España. Puede omitir celebraciones españolas o diocesanas. No se han calculado rangos ni primeras vísperas.",
+      "hoursComplete": true,
+      "complete": false,
+      "sections": 6,
+      "updatedAt": "2026-12-23T03:28:16.387Z"
     }
   ],
   "common": [
@@ -1404,8 +1415,8 @@
       "2026-11-08": "Domingo XXXII del tiempo ordinario en el calendario CEE. Las variantes locales deben comprobarse."
     }
   },
-  "updatedAt": "2026-12-22T04:00:20.362Z",
+  "updatedAt": "2026-12-23T03:28:52.475Z",
   "availableFrom": "2026-11-05",
-  "availableTo": "2026-12-25",
-  "commonUpdatedAt": "2026-12-22T04:00:20.361Z"
+  "availableTo": "2026-12-26",
+  "commonUpdatedAt": "2026-12-23T03:28:52.475Z"
 }
